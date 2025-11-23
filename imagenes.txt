@@ -1,0 +1,18 @@
+img/
+├── galeria/
+│   ├── actualizacion1-lg.jpg
+│   ├── actualizacion1-thumb.jpg
+│   ├── actualizacion2-lg.jpg
+│   ├── actualizacion2-thumb.jpg
+│   ├── limpieza1-lg.jpg
+│   ├── limpieza1-thumb.jpg
+│   ├── limpieza2-lg.jpg
+│   ├── limpieza2-thumb.jpg
+│   ├── redes1-lg.jpg
+│   ├── redes1-thumb.jpg
+│   ├── redes2-lg.jpg
+│   ├── redes2-thumb.jpg
+│   ├── reparacion1-lg.jpg
+│   ├── reparacion1-thumb.jpg
+│   ├── reparacion2-lg.jpg
+│   └── reparacion2-thumb.jpg
